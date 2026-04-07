@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/feature-a/assets/:path*",
+      "destination": "/assets/:path*"
+    },
+    {
+      "source": "/feature-a/:path*",
+      "destination": "/index.html"
+    }
+  ]
+}
